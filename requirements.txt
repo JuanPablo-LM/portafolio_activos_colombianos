@@ -1,0 +1,14 @@
+
+# Procesamiento y análisis numérico
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+
+# Visualización
+matplotlib==3.11.2
+
+# Datos financieros
+yfinance==1.7.0
+
+# Jupyter
+ipykernel==7.4.0
