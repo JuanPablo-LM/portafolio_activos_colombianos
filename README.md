@@ -1,29 +1,38 @@
-# Portafolio de activos colombianos
+# Optimización de portafolios de activos colombianos
 
-## Descripción
-Proyecto de análisis de portafolios de inversión
-con activos del mercado colombiano utilizando Python.
+Este proyecto de análisis financiero incorpora el modelo de **media-varianza de Markowitz** con el histórico de precios y rendimientos de activos de la BVC en **Python**. 
+El proyecto incorpora visualización de series históricas, un modelo matricial de referencia y un **dashboard interactivo** para seleccionar activos y optimizar sus participaciones.
 
-## Objetivos
-- Obtener y procesar información financiera histórica.
-- Analizar rendimientos, volatilidad y correlaciones.
-- Construir y evaluar portafolios de inversión.
-- Aplicar herramientas de optimización financiera.
+### Autor: Juan Pablo Lozano
 
-## Fuentes de datos
-- Api Yahoo Finance.
-- BVC.
-- Investing.
+## Visualización
 
-## Herramientas
-- Python
-- Jupyter Notebook
-- Git y GitHub
+### Precios históricos
 
-## Estructura del proyecto
-- `notebooks/`: análisis y exploración de datos.
-- `raw/`: datos originales (excluidos de Git).
-- `.gitignore`: reglas de exclusión del repositorio.
+<p align="center">
+  <img src="assets/images/precios_historicos.png" width="750" alt="Precios históricos">
+</p>
 
-## Estado del proyecto
-En desarrollo.
+### Variaciones diarias
+
+<p align="center">
+  <img src="assets/images/rendimientos_diarios.png" width="750" alt="Rendimientos diarios">
+</p>
+
+Ambas figuras muestran las series individuales por activo y destacan el **máximo en verde** y el **mínimo en rojo**. Se exportan automáticamente al ejecutar el notebook de visualización.
+
+
+## Dashboard de optimización
+![Dashboard interactivo de Markowitz](assets/images/dashboard_optimizacion.png)
+
+El dashboard permite elegir entre dos objetivos:
+
+| Objetivo | Formulación | Restricciones |
+|---|---|---|
+| **Minimizar riesgo** | Minimizar la varianza del portafolio | Pesos no negativos; suma de pesos igual a 100 % |
+| **Maximizar rendimiento** | Maximizar el rendimiento medio histórico | Pesos no negativos; mínimos y máximos individuales; suma de pesos igual a 100 % |
+
+
+## Fuentes
+### API Yahoo Finance
+Los precios históricos se han trabajado principalmente a partir de **Yahoo Finance**, con revisión de cobertura, fechas de negociación y posibles inconsistencias.
