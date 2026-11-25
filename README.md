@@ -16,21 +16,22 @@ El proyecto incorpora visualización de series históricas, un modelo matricial 
 ### Variaciones diarias
 
 <p align="center">
-  <img src="assets/images/rendimientos_diarios.png" width="750" alt="Rendimientos diarios">
+  <img src="assets/images/rendimientos_diarios.png" width="750" alt="Rendimientos diarios">ñ
 </p>
 
 Ambas figuras muestran las series individuales por activo y destacan el **máximo en verde** y el **mínimo en rojo**. Se exportan automáticamente al ejecutar el notebook de visualización.
 
 
 ## Dashboard de optimización
-![Dashboard interactivo de Markowitz](assets/images/dashboard_optimizacion.png)
 
-El dashboard permite elegir entre dos objetivos:
+El dashboard permite seleccionar activos, establecer restricciones y visualizar las participaciones óptimas, el rendimiento esperado y la volatilidad.
 
 | Objetivo | Formulación | Restricciones |
 |---|---|---|
 | **Minimizar riesgo** | Minimizar la varianza del portafolio | Pesos no negativos; suma de pesos igual a 100 % |
 | **Maximizar rendimiento** | Maximizar el rendimiento medio histórico | Pesos no negativos; mínimos y máximos individuales; suma de pesos igual a 100 % |
+
+![Dashboard interactivo de Markowitz](assets/images/dashboard_optimizacion.png)
 
 
 ## Fuentes
