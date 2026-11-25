@@ -12,3 +12,9 @@ yfinance==1.7.0
 
 # Jupyter
 ipykernel==7.4.0
+
+# Interfaz interactiva
+ipywidgets==8.1.9
+voila==0.5.13
+plotly
+anywidget
