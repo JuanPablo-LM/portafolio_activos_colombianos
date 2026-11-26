@@ -24,7 +24,9 @@ Ambas figuras muestran las series individuales por activo y destacan el **máxim
 
 ## Dashboard de optimización
 
-El dashboard permite seleccionar activos, establecer restricciones y visualizar las participaciones óptimas, el rendimiento esperado y la volatilidad.
+El dashboard permite seleccionar activos, establecer restricciones y visualizar las participaciones óptimas, el rendimiento esperado y la volatilidad. 
+
+#### *"Es necesario descargar y ejecutar el proyecto de manera local para interactuar con el dashboard"*
 
 | Objetivo | Formulación | Restricciones |
 |---|---|---|
@@ -37,3 +39,5 @@ El dashboard permite seleccionar activos, establecer restricciones y visualizar 
 ## Fuentes
 ### API Yahoo Finance
 Los precios históricos se han trabajado principalmente a partir de **Yahoo Finance**, con revisión de cobertura, fechas de negociación y posibles inconsistencias.
+
+
